@@ -33,6 +33,7 @@ BuildRequires: cmake(KF6Mime)
 BuildRequires: cmake(KF6Notifications)
 BuildRequires: cmake(KF6ItemModels)
 BuildRequires: cmake(KF6WindowSystem)
+BuildRequires: cmake(KF6IconThemes)
 BuildRequires: %mklibname -d KF6BreezeIcons
 BuildRequires: pkgconfig(md4c)
 BuildRequires: pkgconfig(md4c-html)
