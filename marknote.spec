@@ -51,6 +51,6 @@ headings, lists, check boxes, images and more.
 %{_datadir}/applications/org.kde.marknote.desktop
 %{_datadir}/icons/hicolor/scalable/apps/org.kde.marknote.svg
 %{_datadir}/metainfo/org.kde.marknote.metainfo.xml
-%{_datadir}/qlogging-categories6/marknote.categories
+%{_datadir}/config.kcfg/marknotesettings.kcfg
 %{_datadir}/knotifications6/marknote.notifyrc
 %{_datadir}/krunner/dbusplugins/plasma-runner-marknote.desktop
