@@ -37,6 +37,7 @@ BuildRequires: cmake(KF6IconThemes)
 BuildRequires: %mklibname -d KF6BreezeIcons
 BuildRequires: pkgconfig(md4c)
 BuildRequires: pkgconfig(md4c-html)
+BuildRequires: cmake(md4qt)
 
 %description
 Write down your thoughts.
